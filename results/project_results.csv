@@ -1,0 +1,5 @@
+Model,Dataset,Task,Images,Accuracy,Precision,Sensitivity,Specificity,F1_Score,ROC_AUC,QWK,Notes
+ResNet50 Fine-tuned,APTOS 2019,5-class DR classification,733,77.76,,,,61.0,,0.8497,Internal validation; macro F1 = 0.61
+ResNet50 Fine-tuned,RFMiD,DR binary classification,384,83.33,57.41,77.5,84.87,65.96,90.09,,Internal validation
+ResNet50,ACRIMA,Glaucoma binary classification,106,91.51,90.32,94.92,87.23,92.56,98.63,,Internal held-out test
+ACRIMA-trained ResNet50,Drishti-GS1,Glaucoma binary classification,51,74.51,74.51,100.0,0.0,85.39,70.65,,External evaluation; all images predicted glaucoma at threshold 0.5
